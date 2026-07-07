@@ -1,7 +1,7 @@
 # Hi, my name is Gabriel Willms! 👋
 
-Full Stack Developer
-Curitiba, Brazil
+Full Stack Developer<br>
+Curitiba, Brazil<br>
 🌐 [gwillms.dev](https://gwillms.dev)
 
 ## About me
